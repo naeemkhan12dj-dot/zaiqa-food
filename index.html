@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>www.Zaiqafoodcenter</title>
+</head>
+<style>
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: rgba(0,0,0,0.7);
+  
+}
+
+.logo img{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a{
+  text-decoration: none;
+  color:  #ff6600;
+  font-size: 50px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover{
+  color: #f4a261;
+}
+/* Hero Section */
+.hero{
+  height: 90vh;
+  background:url("bgpic.png") center /cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color:  #ff6600;
+  font-family: Georgia, serif;
+
+}
+.hero-content{
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero-content h1{
+  font-size: 80px;
+  margin-bottom:10px;
+}
+
+.hero-content p{
+  font-size: 30px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn{
+  display: inline-block;
+  padding: 12px 30px;
+  background: #f4a261;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  background: #e76f51;
+}
+.container{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+background:black;
+}
+
+.card{
+width:250px;
+height:200px;
+border-radius:15px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+color: #ff6600;
+font-size:25px;
+font-weight:bold;
+
+background-size:cover;
+background-position:center;
+transition:0.3s;
+cursor:pointer;
+margin-top:30px;
+margin-bottom:30px
+
+}
+
+/* CARD 1 */
+.card1{
+background-image:
+linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("chicken.png");
+}
+
+/* CARD 2 */
+.card2{
+background-image:
+linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("muttonp.png");
+}
+
+/* CARD 3 */
+.card3{
+background-image:
+linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("barbq.png");
+}
+
+/* CARD 4 */
+.card4{
+background-image:
+linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("karhai.png");
+}
+
+
+
+
+
+
+
+.card:hover{
+transform:scale(0.97);
+}
+
+.card:active{
+transform:scale(0.92);
+
+
+
+  
+}
+
+.card h3{
+  font-size: 24px;
+  color: #333;
+}
+/* Footer */
+.footer{
+  background: rgba(0,0,0,0.7);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  
+  
+}
+
+
+
+</style>
+<body>
+  <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="menucard.html">Menu</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="about us.html">About Us</a></li>
+  </ul>
+</nav>
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Delicious Food Delivered Fast</h1>
+    <p>Enjoy fresh and tasty meals at your doorstep. Order now and satisfy your cravings with our special dishes.</p>
+    <a href="orderform.html" class="btn">Order Now</a>
+  </div>
+</section>
+<div class="container">
+
+<div class="card card1">
+<h2>Biryani</h2>
+</div>
+
+<div class="card card2">
+<h2>Pulao</h2>
+</div>
+
+<div class="card card3">
+<h2>BBQ</h2>
+</div>
+
+<div class="card card4">
+<h2>Karahi</h2>
+</div>
+
+</div>
+<!-- Footer -->
+<footer class="footer">
+  <p>© 2026 Let's Eat | All Rights Reserved</p>
+</footer>
+</body>
+</html>

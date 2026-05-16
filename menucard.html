@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Restaurant Menu</title>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background: #0f0f0f;
+    color: white;
+}
+
+/* HEADING */
+
+.main-title{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.main-title h1{
+    font-size: 60px;
+    color:  #ff6600;
+}
+
+.main-title p{
+    margin-top: 10px;
+    color:  #ff6600;
+}
+
+/* SECTION */
+
+.menu-section{
+    width: 90%;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+.menu-section h2{
+    color:  #ff6600;
+    font-size: 40px;
+    margin: 40px 0 25px;
+    border-left: 5px solid gold;
+    padding-left: 15px;
+}
+
+/* CARDS */
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 25px;
+}
+
+/* CARD */
+
+.card{
+    background:  #1a1a1a;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.5s;
+    border: 1px solid #333;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 20px gold;
+}
+
+/* IMAGE */
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+
+.content{
+    padding: 20px;
+}
+
+.content h3{
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #ff6600;
+   
+}
+
+.content p{
+    color:  #ff6600;
+    line-height: 24px;
+}
+
+/* PRICE */
+
+.price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.price h4{
+    color: #ff6600;
+    font-size: 28px;
+}
+
+.price button{
+    padding: 10px 18px;
+    border: none;
+    border-radius: 30px;
+    background:  #ff6600;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.price button:hover{
+    background: white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.main-title h1{
+    font-size: 40px;
+}
+
+.menu-section h2{
+    font-size: 30px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HEADING -->
+
+<div class="main-title">
+    <h1>Our Delicious Menu</h1>
+    <p>Fresh Food & Fast Delivery</p>
+</div>
+
+<!-- BIRYANI -->
+
+<div class="menu-section">
+
+<h2>Biryani</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="Chicken.png">
+
+<div class="content">
+<h3>Chicken Biryani</h3>
+<p>Spicy chicken biryani with delicious rice and masala.</p>
+
+<div class="price">
+<h4>Rs 550</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="beef.png">
+
+<div class="content">
+<h3>Beef Biryani</h3>
+<p>Traditional beef biryani with rich desi taste.</p>
+
+<div class="price">
+<h4>Rs 800</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="mutton.png">
+
+<div class="content">
+<h3>Mutton Biryani</h3>
+<p>Special mutton biryani cooked with premium spices.</p>
+
+<div class="price">
+<h4>Rs 1100</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- PULAO -->
+
+<div class="menu-section">
+
+<h2>Pulao</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="chickenpulao.png">
+
+<div class="content">
+<h3>Chicken Pulao</h3>
+<p>Soft rice pulao with juicy chicken pieces.</p>
+
+<div class="price">
+<h4>Rs 400</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="chanapulao.png">
+
+<div class="content">
+<h3>Channa Pulao</h3>
+<p>Healthy vegetable pulao with aromatic rice.</p>
+
+<div class="price">
+<h4>Rs 350</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="muttonpulao.png">
+
+<div class="content">
+<h3>Mutton Pulao</h3>
+<p>Classic pulao with tender mutton and spices.</p>
+
+<div class="price">
+<h4>Rs 800</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- BBQ -->
+
+<div class="menu-section">
+
+<h2>BBQ</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="tikka.png">
+
+<div class="content">
+<h3>Chicken Tikka</h3>
+<p>Smoky chicken tikka with spicy flavor.</p>
+
+<div class="price">
+<h4>Rs 500</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="kabab.png">
+
+<div class="content">
+<h3>Seekh Kabab</h3>
+<p>Soft and juicy seekh kabab with green chutney.</p>
+
+<div class="price">
+<h4>Rs 450</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="beefboti.png">
+
+<div class="content">
+<h3>Beef Boti</h3>
+<p>Grilled beef boti with smoky BBQ taste.</p>
+
+<div class="price">
+<h4>Rs 700</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- DESI FOOD -->
+
+<div class="menu-section">
+
+<h2>Desi Food</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="karhai.png">
+
+<div class="content">
+<h3>Chicken Karahi</h3>
+<p>Traditional chicken karahi with desi masala.</p>
+
+<div class="price">
+<h4>Rs 1800</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="images (19).jpeg">
+
+<div class="content">
+<h3>Haleem</h3>
+<p>Hot and spicy haleem topped with fried onions.</p>
+
+<div class="price">
+<h4>Rs 300</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="nehar.png">
+
+<div class="content">
+<h3> Nalli Nihari</h3>
+<p>Special beef nihari with buttery naan.</p>
+
+<div class="price">
+<h4>Rs 800</h4>
+<button>Order</button>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
